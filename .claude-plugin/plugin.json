@@ -7,6 +7,7 @@
     "url": "https://nummai.com"
   },
   "homepage": "https://nummai.com/plugin",
+  "privacyPolicyUrl": "https://nummai.com/privacidade",
   "repository": "https://github.com/Nummaa/numma-plugin",
   "keywords": ["clinica", "whatsapp", "agenda", "pacientes", "operations"],
   "skills": "./skills/",
