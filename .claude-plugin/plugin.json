@@ -1,7 +1,7 @@
 {
   "name": "numma-equipe",
   "displayName": "Numma",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Veja o trabalho, os resultados e as pendências das Operations da sua clínica, consulte a agenda e os pacientes, pause ou retome uma Operation e peça ajustes à Numma.",
   "author": {
     "name": "Numma",
@@ -13,6 +13,7 @@
   "privacyPolicyUrl": "https://nummai.com/privacidade",
   "termsOfServiceUrl": "https://nummai.com/termos",
   "repository": "https://github.com/Nummaa/numma-plugin",
+  "icon": "./assets/logo.png",
   "keywords": ["clinica", "whatsapp", "agenda", "pacientes", "operations"],
   "skills": "./skills/",
   "mcpServers": {
