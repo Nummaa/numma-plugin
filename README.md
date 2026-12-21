@@ -21,9 +21,16 @@ Quem gerencia Operations no app também pode pausar ou retomar uma Operation,
 sempre depois de uma prévia e de uma confirmação explícita, e mandar um pedido
 de ajuste para a revisão diária da Numma.
 
+## Resumo diário
+
+Se você pedir, o plugin entrega o texto pronto de um resumo diário para você
+agendar nas tarefas agendadas do seu app. O plugin não cria a tarefa. O resumo
+traz só contagens e links do app, sem nome nem telefone de paciente, e não
+manda mensagem a paciente nem muda nada na clínica.
+
 ## Como conectar
 
-1. Instale o plugin ou adicione o conector da Numma no Claude.
+1. Ative o plugin ou adicione o conector da Numma no Claude.
 2. Entre com a sua conta da Numma e escolha a clínica.
 3. Escolha se a conexão só lê ou se também pode pausar, retomar e pedir.
 
