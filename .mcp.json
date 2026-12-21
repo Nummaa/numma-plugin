@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "numma": {
-      "type": "http",
-      "url": "https://api.nummai.com/mcp"
-    }
-  }
-}

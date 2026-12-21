@@ -15,5 +15,10 @@
   "repository": "https://github.com/Nummaa/numma-plugin",
   "keywords": ["clinica", "whatsapp", "agenda", "pacientes", "operations"],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "numma": {
+      "type": "http",
+      "url": "https://api.nummai.com/mcp"
+    }
+  }
 }
